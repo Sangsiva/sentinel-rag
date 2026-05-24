@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.deck_venv/
+venv/
+env/
+
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights / checkpoints (too large for GitHub)
+reference_implementations/rag_pipeline/legal_finetuning/legal-llm-finetuned/
+reference_implementations/rag_pipeline/legal_finetuning/demo-finetuned/
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
+
+# Generated artifacts (regenerable from generate_deck.py)
+# (keeping deck.pptx in repo as it's the deliverable)
